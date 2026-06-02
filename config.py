@@ -17,7 +17,8 @@ CATEGORY_COMPLETED = "「✅」Completed Timers"
 CHANNEL_PREFIX = "!s1"
 CHANNEL_PREFIXES = ["!s1", "!s2", "!s3"]
 
-TIMER_FILE = "data/timers.json"
-NOTES_FILE = "data/notes.json"
-HISTORY_FILE = "data/history.json"
-SERVER_TIMER_FILE = "data/server_timers.json"
+DATA_DIR = os.getenv("DATA_DIR", "data")
+TIMER_FILE = f"{DATA_DIR}/timers.json"
+NOTES_FILE = f"{DATA_DIR}/notes.json"
+HISTORY_FILE = f"{DATA_DIR}/history.json"
+SERVER_TIMER_FILE = f"{DATA_DIR}/server_timers.json"
